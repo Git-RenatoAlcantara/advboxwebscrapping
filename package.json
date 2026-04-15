@@ -7,6 +7,10 @@
     "build": "tsc",
     "start": "node dist/index.js",
     "dev": "ts-node src/index.ts",
+    "pm2:start": "npm run build && pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop advbox-scraper",
+    "pm2:restart": "npm run build && pm2 restart advbox-scraper",
+    "pm2:logs": "pm2 logs advbox-scraper",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

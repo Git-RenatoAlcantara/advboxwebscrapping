@@ -233,9 +233,10 @@ async function fetchContacts(page: Page, _context: BrowserContext): Promise<void
 async function main(): Promise<void> {
   const sessionExists = fs.existsSync(SESSION_FILE);
 
+  const headless = process.env.HEADLESS === 'true';
   const browser = await chromium.launch({
-    headless: false, // Coloque true para rodar sem interface gráfica
-    slowMo: 50,
+    headless,
+    slowMo: headless ? 0 : 50,
   });
 
   let context: BrowserContext;

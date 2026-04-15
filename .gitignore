@@ -5,3 +5,4 @@ session/
 contacts.json
 *.html
 .playwright-mcp/
+logs/
