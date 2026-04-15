@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+session/
+contacts.json
+*.html
+.playwright-mcp/
